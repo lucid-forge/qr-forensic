@@ -1,0 +1,4 @@
+Pillow>=11.0,<13
+zxing-cpp>=2.3,<4
+reedsolo>=1.7,<2
+opencv-python-headless>=4.10,<5

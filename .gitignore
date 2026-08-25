@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.test-deps/
+venv/
+dist/
+build/
+*.egg-info/
+*.qrproj.json
+*.qrproj.json.tmp
+.DS_Store
+Thumbs.db

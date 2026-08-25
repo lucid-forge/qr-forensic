@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qr-forensic"
+version = "3.0.0"
+description = "Desktop toolkit for reconstructing and decoding damaged QR Code versions 1 to 4"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "QR Forensic contributors" }]
+keywords = ["qr-code", "image-processing", "reed-solomon", "tkinter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics :: Capture :: Scanners",
+]
+dependencies = [
+    "Pillow>=11.0,<13",
+    "zxing-cpp>=2.3,<4",
+    "reedsolo>=1.7,<2",
+    "opencv-python-headless>=4.10,<5",
+]
+
+[project.optional-dependencies]
+test = ["qrcode>=8.2,<9"]
+
+[project.scripts]
+qr-forensic = "qr_forensic.app:run"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pyright]
+include = ["src"]
+pythonVersion = "3.11"
